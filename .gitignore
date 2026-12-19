@@ -1,0 +1,9 @@
+kitwork/
+__pycache__/
+*.tar.gz
+bundle*.json
+bundle*.err
+check*.json
+check*.err
+muse-usage.jsonl
+output/
